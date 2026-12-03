@@ -24,8 +24,6 @@ operations:
     channel:
       $ref: "#/channels/handlaggning.requests"
     reply:
-      address:
-        description: Resultatet skickas tillbaka till originator.
       channel:
         $ref: "#/channels/handlaggning.responses"
 
@@ -72,8 +70,7 @@ components:
           description: Utfall av handläggningen, t.ex. GODKÄND eller EJ GODKÄND. Vid fel sätts värdet till FEL.
         error:
           $ref: "#/components/schemas/HandlaggningErrorInformation"
-          description: Finns endast när ett fel uppstått, annars null
-          nullable: true
+          description: Finns endast när ett fel uppstått, annars exkluderas det
 
   messages:
     HandlaggningRequestMessage:

@@ -1,0 +1,7 @@
+name: Bundle API Release
+
+on: [workflow_dispatch]
+
+jobs:
+  call-workflow:
+    uses: Forsakringskassan/.github/.github/workflows/bundle-gradle-release.yaml@7dc0edc0051d2e7b37cfbe45b51841141ee3a835 # main
