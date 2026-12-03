@@ -1,3 +1,20 @@
+## 2.0.0 (2026-12-03)
+
+### Breaking changes
+
+-  Switch to gradle from maven ([488c2](https://github.com/Forsakringskassan/rimfrost-process-asyncapi/commit/488c25adb0f4b06) Lars Persson)  
+
+### Features
+
+-  Switch to gradle from maven ([488c2](https://github.com/Forsakringskassan/rimfrost-process-asyncapi/commit/488c25adb0f4b06) Lars Persson)  
+
+### Bug Fixes
+
+-  **deps**  update dependency com.fasterxml.jackson.core:jackson-annotations to v2.23 ([4e84d](https://github.com/Forsakringskassan/rimfrost-process-asyncapi/commit/4e84ddb95adc49e) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([93b0b](https://github.com/Forsakringskassan/rimfrost-process-asyncapi/commit/93b0b4da3f53285) renovate[bot])  
 # rimfrost-process-asyncapi changelog
 
 Changelog of rimfrost-process-asyncapi.
